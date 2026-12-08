@@ -1,0 +1,8 @@
+Add your own vehicle photos in this folder using these exact filenames:
+bolero-neo.jpg
+scorpio.jpg
+ertiga.jpg
+force-traveller.jpg
+xuv-7xo.jpg
+
+The website will show a simple vehicle icon until each photo is added.
