@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#b95b20">
+<title>Miku Tour & Travels | Bhawanipatna</title>
+<meta name="description" content="Miku Tour & Travels offers taxi, official travel, field visits, wedding transportation, picnics and outstation tours in Odisha.">
+<style>
+:root{--orange:#c66a2b;--dark:#29231e;--cream:#fff9f1;--muted:#766d65;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:var(--dark);background:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,90%);margin:auto}
+header{background:var(--white);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px #0000000d}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:19px;font-weight:800;letter-spacing:.5px}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:25px;align-items:center}
+.nav-links a{font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--orange)}
+.menu-btn{display:none;background:none;border:0;font-size:27px;cursor:pointer;color:var(--dark)}
+.btn{display:inline-block;background:var(--orange);color:white;padding:13px 22px;border-radius:6px;font-weight:700;font-size:14px;text-align:center}
+.btn:hover{background:#a94e17}
+.hero{background:linear-gradient(120deg,#fff4e7,#f8dfc5);padding:85px 0;text-align:center}
+.hero-label{color:var(--orange);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.12;margin:16px auto;max-width:750px}
+.hero p{max-width:590px;margin:0 auto 25px;color:var(--muted)}
+.hero .btn{margin:5px}
+.btn-outline{background:transparent;border:1px solid var(--orange);color:var(--orange)}
+.btn-outline:hover{color:white}
+section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:30px;margin-bottom:8px}
+.section-title p{color:var(--muted);font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{border:1px solid #eee6dd;border-radius:10px;padding:24px;background:white}
+.service-icon{font-size:30px;margin-bottom:12px}
+.service h3{font-size:17px;margin-bottom:7px}
+.service p{color:var(--muted);font-size:13px}
+.fleet-section{background:var(--cream)}
+.fleet{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.vehicle{background:white;border-radius:12px;overflow:hidden;border:1px solid #eee8e0}
+.vehicle-photo{height:210px;background:linear-gradient(135deg,#f3e2d0,#e6c4a5);display:grid;place-items:center;overflow:hidden}
+.vehicle-photo img{width:100%;height:100%;object-fit:cover}
+.vehicle-fallback{display:none;font-size:75px}
+.vehicle-info{padding:19px}
+.vehicle-info h3{font-size:19px;margin-bottom:5px}
+.vehicle-info p{color:var(--muted);font-size:13px}
+.vehicle-info a{display:inline-block;color:var(--orange);font-size:13px;font-weight:bold;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about h2{font-size:30px;margin-bottom:15px}
+.about p{color:var(--muted);font-size:15px}
+.about-box{background:var(--cream);padding:30px;border-radius:12px}
+.about-box div{margin:12px 0;font-weight:600}
+.booking{background:var(--dark);color:white;text-align:center;padding:55px 20px}
+.booking h2{font-size:29px;margin-bottom:10px}
+.booking p{color:#ddd0c5;margin-bottom:22px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact-card{padding:24px;border:1px solid #eee6dd;border-radius:10px}
+.contact-card h3{margin-bottom:8px}
+.contact-card p{color:var(--muted);font-size:14px}
+.contact-card a{color:var(--orange);font-weight:bold}
+footer{background:#211c18;color:white;text-align:center;padding:25px 15px;font-size:12px}
+footer p{color:#c9bdb2;margin-top:5px}
+.whatsapp-float{position:fixed;bottom:20px;right:18px;z-index:99;background:#20b85a;color:white;padding:13px 17px;border-radius:40px;font-size:14px;font-weight:bold;box-shadow:0 4px 15px #0003}
+@media(max-width:700px){
+.nav{min-height:62px}.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:62px;left:0;width:100%;background:white;padding:20px;flex-direction:column;align-items:flex-start;gap:18px;box-shadow:0 8px 12px #00000012}
+.nav-links.open{display:flex}
+.hero{padding:65px 0}section{padding:48px 0}
+.services{grid-template-columns:repeat(2,1fr);gap:12px}
+.service{padding:16px}.service h3{font-size:15px}.service p{font-size:12px}
+.fleet{grid-template-columns:1fr;gap:16px}.vehicle-photo{height:205px}
+.about{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}
+.section-title h2{font-size:25px}.whatsapp-float{bottom:14px;right:12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">MIKU <span>TOUR &amp; TRAVELS</span></a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false" id="menuButton">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" onclick="closeMenu()">Home</a><a href="#services" onclick="closeMenu()">Services</a>
+      <a href="#fleet" onclick="closeMenu()">Our Fleet</a><a href="#about" onclick="closeMenu()">About</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="container">
+  <div class="hero-label">Bhawanipatna, Odisha</div>
+  <h1>Every Journey,<br>One Trusted Partner.</h1>
+  <p>Reliable transportation for official duties, field visits, taxi services, weddings, picnics and long-distance tours.</p>
+  <a class="btn" href="https://wa.me/917978524497?text=Hello%2C%20I%20want%20to%20book%20a%20vehicle%20through%20Miku%20Tour%20%26%20Travels." target="_blank" rel="noopener">Book Through WhatsApp</a>
+  <a class="btn btn-outline" href="#fleet">Explore Our Fleet</a>
+</div></section>
+<section id="services"><div class="container">
+  <div class="section-title"><h2>Our Services</h2><p>Travel solutions for every occasion.</p></div>
+  <div class="services">
+    <article class="service"><div class="service-icon">💼</div><h3>Official &amp; Corporate Travel</h3><p>Transportation for official duties, meetings and office visits.</p></article>
+    <article class="service"><div class="service-icon">🚕</div><h3>Taxi Services</h3><p>Local taxi, pickup, drop and outstation services.</p></article>
+    <article class="service"><div class="service-icon">📍</div><h3>Field Visits</h3><p>Vehicles for surveys, inspections and project activities.</p></article>
+    <article class="service"><div class="service-icon">💐</div><h3>Marriage Parties</h3><p>Transportation for weddings and family functions.</p></article>
+    <article class="service"><div class="service-icon">🌳</div><h3>Picnic &amp; Outings</h3><p>Travel arrangements for picnics and group outings.</p></article>
+    <article class="service"><div class="service-icon">🛣️</div><h3>Long Tours</h3><p>Outstation journeys, sightseeing and long-distance travel.</p></article>
+  </div>
+</div></section>
+<section class="fleet-section" id="fleet"><div class="container">
+  <div class="section-title"><h2>Our Fleet</h2><p>Choose the right vehicle for your journey.</p></div>
+  <div class="fleet">
+    <article class="vehicle"><div class="vehicle-photo"><img src="images/bolero-neo.jpg" alt="Mahindra Bolero Neo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="vehicle-fallback">🚙</div></div><div class="vehicle-info"><h3>Mahindra Bolero Neo</h3><p>Ideal for official travel, field visits and family trips.</p><a href="https://wa.me/917978524497?text=I%20am%20interested%20in%20booking%20a%20Bolero%20Neo." target="_blank" rel="noopener">Enquire Now →</a></div></article>
+    <article class="vehicle"><div class="vehicle-photo"><img src="images/scorpio.jpg" alt="Mahindra Scorpio" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="vehicle-fallback">🚙</div></div><div class="vehicle-info"><h3>Mahindra Scorpio</h3><p>Suitable for local travel and outstation journeys.</p><a href="https://wa.me/917978524497?text=I%20am%20interested%20in%20booking%20a%20Scorpio." target="_blank" rel="noopener">Enquire Now →</a></div></article>
+    <article class="vehicle"><div class="vehicle-photo"><img src="images/ertiga.jpg" alt="Maruti Suzuki Ertiga" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="vehicle-fallback">🚐</div></div><div class="vehicle-info"><h3>Maruti Suzuki Ertiga</h3><p>A practical choice for family and group travel.</p><a href="https://wa.me/917978524497?text=I%20am%20interested%20in%20booking%20an%20Ertiga." target="_blank" rel="noopener">Enquire Now →</a></div></article>
+    <article class="vehicle"><div class="vehicle-photo"><img src="images/force-traveller.jpg" alt="Force Traveller" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="vehicle-fallback">🚐</div></div><div class="vehicle-info"><h3>Force Traveller</h3><p>Suitable for group tours, picnics and events.</p><a href="https://wa.me/917978524497?text=I%20am%20interested%20in%20booking%20a%20Force%20Traveller." target="_blank" rel="noopener">Enquire Now →</a></div></article>
+    <article class="vehicle"><div class="vehicle-photo"><img src="images/xuv-7xo.jpg" alt="Mahindra XUV 7XO" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="vehicle-fallback">🚙</div></div><div class="vehicle-info"><h3>Mahindra XUV 7XO</h3><p>A premium SUV option for comfortable journeys.</p><a href="https://wa.me/917978524497?text=I%20am%20interested%20in%20booking%20a%20Mahindra%20XUV%207XO." target="_blank" rel="noopener">Enquire Now →</a></div></article>
+  </div>
+</div></section>
+<section id="about"><div class="container about">
+  <div><h2>About Miku Tour &amp; Travels</h2><p>Miku Tour &amp; Travels provides transportation solutions for individuals, families, organisations and official travel requirements. From local journeys to long tours, we aim to make every journey comfortable and convenient.</p></div>
+  <div class="about-box"><div>✓ Official &amp; Corporate Travel</div><div>✓ Taxi &amp; Outstation Services</div><div>✓ Field Visits &amp; Project Travel</div><div>✓ Weddings, Picnics &amp; Tours</div><div>✓ Multiple Vehicle Options</div></div>
+</div></section>
+<section class="booking"><h2>Plan Your Next Journey</h2><p>Contact us today for vehicle availability and booking enquiries.</p>
+<a class="btn" href="https://wa.me/917978524497?text=Hello%2C%20I%20want%20to%20enquire%20about%20vehicle%20booking." target="_blank" rel="noopener">Book Through WhatsApp</a></section>
+<section id="contact"><div class="container">
+  <div class="section-title"><h2>Contact Us</h2><p>We are ready to help with your travel requirements.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card"><h3>📞 Phone &amp; WhatsApp</h3><p>Call us for bookings and enquiries.</p><a href="tel:+917978524497">+91 79785 24497</a></div>
+    <div class="contact-card"><h3>📍 Our Location</h3><p>Bhawanipatna, Kalahandi, Odisha – 766001, India</p></div>
+  </div>
+</div></section>
+</main>
+<footer><strong>MIKU TOUR &amp; TRAVELS</strong><p>Bhawanipatna, Kalahandi, Odisha – 766001</p><p>© <span id="year"></span> Miku Tour &amp; Travels. All Rights Reserved.</p></footer>
+<a class="whatsapp-float" href="https://wa.me/917978524497?text=Hello%2C%20I%20want%20to%20book%20a%20vehicle." target="_blank" rel="noopener">WhatsApp Booking</a>
+<script>
+function toggleMenu(){
+ const nav=document.getElementById("navLinks");
+ const btn=document.getElementById("menuButton");
+ nav.classList.toggle("open");
+ btn.setAttribute("aria-expanded",nav.classList.contains("open")?"true":"false");
+}
+function closeMenu(){
+ document.getElementById("navLinks").classList.remove("open");
+ document.getElementById("menuButton").setAttribute("aria-expanded","false");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
